@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Campus Dashboard | Greenfield University</title>
+
+  <!-- Set the theme before the first paint to avoid a flash of the wrong colours -->
+  <script>
+    (function () {
+      var saved = null;
+      try { saved = localStorage.getItem("campus-theme"); } catch (e) {}
+      var prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+      document.documentElement.dataset.theme = saved || (prefersDark ? "dark" : "light");
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#home">
+        <svg class="logo" viewBox="0 0 40 40" aria-hidden="true">
+          <rect width="40" height="40" rx="10" fill="currentColor"/>
+          <path d="M20 10 6 17l14 7 14-7-14-7Zm-8 12v5c4 4 12 4 16 0v-5l-8 4-8-4Z" fill="#fff"/>
+        </svg>
+        <span>Greenfield University</span>
+      </a>
+
+      <nav aria-label="Main">
+        <ul class="nav-list">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#events">Events</a></li>
+          <li><a href="#clubs">Clubs</a></li>
+          <li><a href="#services">Services</a></li>
+        </ul>
+      </nav>
+
+      <button type="button" id="theme-toggle" class="btn btn-ghost" aria-pressed="false">
+        <span class="toggle-icon" aria-hidden="true">🌙</span>
+        <span class="toggle-text">Dark mode</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <section id="home" class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <h1 id="hero-title">Your campus, all in one place</h1>
+        <p class="hero-text">Catch the next event, find your people and never miss a deadline.</p>
+        <p class="hero-actions"><a class="cta" href="#events">See upcoming events</a><a class="cta cta-soft" href="#clubs">Explore clubs</a></p>
+      </div>
+      <svg class="campus-art" viewBox="0 0 520 320" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+          <circle class="orb" cx="430" cy="62" r="34"/>
+          <g class="stars"><circle cx="60" cy="40" r="2.5"/><circle cx="150" cy="80" r="2"/><circle cx="330" cy="35" r="2.5"/><circle cx="490" cy="130" r="2"/><circle cx="220" cy="28" r="1.8"/></g>
+          <g class="cloud"><ellipse cx="105" cy="82" rx="42" ry="13"/><ellipse cx="120" cy="71" rx="23" ry="15"/></g>
+          <path class="hill" d="M0 262Q130 205 270 252T520 232V320H0Z"/>
+          <g class="wall"><rect x="75" y="170" width="140" height="104"/><rect x="305" y="170" width="140" height="104"/><rect x="215" y="105" width="90" height="169"/></g>
+          <g class="roof"><path d="M65 172 85 148H215V172Z"/><path d="M455 172 435 148H305V172Z"/><path d="M205 108 260 52 315 108Z"/></g>
+          <circle class="clock" cx="260" cy="135" r="19"/><path class="hands" d="M260 123v12l9 6"/>
+          <path class="door" d="M240 274v-45a20 20 0 0 1 40 0v45Z"/>
+          <g class="windows"><rect x="91" y="188" width="11" height="15" rx="5"/><rect x="91" y="214" width="11" height="15" rx="5"/><rect x="91" y="240" width="11" height="15" rx="5"/><rect x="113" y="188" width="11" height="15" rx="5"/><rect x="113" y="214" width="11" height="15" rx="5"/><rect x="113" y="240" width="11" height="15" rx="5"/><rect x="135" y="188" width="11" height="15" rx="5"/><rect x="135" y="214" width="11" height="15" rx="5"/><rect x="135" y="240" width="11" height="15" rx="5"/><rect x="157" y="188" width="11" height="15" rx="5"/><rect x="157" y="214" width="11" height="15" rx="5"/><rect x="157" y="240" width="11" height="15" rx="5"/><rect x="179" y="188" width="11" height="15" rx="5"/><rect x="179" y="214" width="11" height="15" rx="5"/><rect x="179" y="240" width="11" height="15" rx="5"/><rect x="321" y="188" width="11" height="15" rx="5"/><rect x="321" y="214" width="11" height="15" rx="5"/><rect x="321" y="240" width="11" height="15" rx="5"/><rect x="343" y="188" width="11" height="15" rx="5"/><rect x="343" y="214" width="11" height="15" rx="5"/><rect x="343" y="240" width="11" height="15" rx="5"/><rect x="365" y="188" width="11" height="15" rx="5"/><rect x="365" y="214" width="11" height="15" rx="5"/><rect x="365" y="240" width="11" height="15" rx="5"/><rect x="387" y="188" width="11" height="15" rx="5"/><rect x="387" y="214" width="11" height="15" rx="5"/><rect x="387" y="240" width="11" height="15" rx="5"/><rect x="409" y="188" width="11" height="15" rx="5"/><rect x="409" y="214" width="11" height="15" rx="5"/><rect x="409" y="240" width="11" height="15" rx="5"/><rect x="239" y="168" width="11" height="15" rx="5"/><rect x="261" y="168" width="11" height="15" rx="5"/></g>
+          <path class="ground" d="M0 274Q260 258 520 274V320H0Z"/>
+          <path class="path" d="M244 270h32l42 50H202Z"/>
+          <g transform="translate(42 256) scale(1.2)"><rect class="trunk" x="-3" y="0" width="6" height="26"/><circle class="leaf" cy="-8" r="20"/><circle class="leaf2" cx="-9" cy="2" r="13"/></g><g transform="translate(477 252) scale(1.35)"><rect class="trunk" x="-3" y="0" width="6" height="26"/><circle class="leaf" cy="-8" r="20"/><circle class="leaf2" cx="-9" cy="2" r="13"/></g><g transform="translate(190 276) scale(0.7)"><rect class="trunk" x="-3" y="0" width="6" height="26"/><circle class="leaf" cy="-8" r="20"/><circle class="leaf2" cx="-9" cy="2" r="13"/></g><g transform="translate(335 276) scale(0.7)"><rect class="trunk" x="-3" y="0" width="6" height="26"/><circle class="leaf" cy="-8" r="20"/><circle class="leaf2" cx="-9" cy="2" r="13"/></g>
+        </svg>
+    </section>
+    <dl class="stats">
+      <div><dt>Upcoming events</dt><dd>3</dd></div>
+      <div><dt>Clubs joined</dt><dd id="club-count">0</dd></div>
+      <div><dt>Unread notices</dt><dd id="unread-count">3</dd></div>
+    </dl>
+
+    <section class="dashboard" aria-label="Dashboard">
+
+      <!-- 1. Campus Events -->
+      <article id="events" class="card card-wide">
+        <header class="card-header">
+          <span class="card-icon" aria-hidden="true">📅</span>
+          <h2>Campus Events</h2>
+          <label class="pin"><input type="checkbox"> Pin</label>
+        </header>
+        <ul class="item-list">
+          <li class="item p1"><div class="poster"><time datetime="2026-12-08"><b>08</b> Dec</time><span aria-hidden="true">🚀</span></div>
+            <div class="item-body"><h3>Tech Symposium</h3><p>Main Auditorium, 10:00 AM</p></div>
+            <button type="button" class="btn" data-toggle data-on="Registered" data-off="Register" aria-pressed="false">Register</button>
+          </li>
+          <li class="item p2"><div class="poster"><time datetime="2026-12-12"><b>12</b> Dec</time><span aria-hidden="true">🎶</span></div>
+            <div class="item-body"><h3>Cultural Night</h3><p>Open Air Theatre, 6:00 PM</p></div>
+            <button type="button" class="btn" data-toggle data-on="Registered" data-off="Register" aria-pressed="false">Register</button>
+          </li>
+          <li class="item p3"><div class="poster"><time datetime="2026-12-18"><b>18</b> Dec</time><span aria-hidden="true">💼</span></div>
+            <div class="item-body"><h3>Career Fair</h3><p>Convention Hall, 9:30 AM</p></div>
+            <button type="button" class="btn" data-toggle data-on="Registered" data-off="Register" aria-pressed="false">Register</button>
+          </li>
+        </ul>
+      </article>
+
+      <!-- 2. Student Clubs -->
+      <article id="clubs" class="card">
+        <header class="card-header">
+          <span class="card-icon" aria-hidden="true">🎭</span>
+          <h2>Student Clubs</h2>
+          <label class="pin"><input type="checkbox"> Pin</label>
+        </header>
+        <ul class="item-list">
+          <li class="item">
+            <span class="avatar a1" aria-hidden="true">💻</span>
+            <div class="item-body"><h3>Coding Club</h3><p>Meets every Wednesday</p></div>
+            <button type="button" class="btn" data-toggle data-club data-on="Joined" data-off="Join" aria-pressed="false">Join</button>
+          </li>
+          <li class="item">
+            <span class="avatar a2" aria-hidden="true">🤖</span>
+            <div class="item-body"><h3>Robotics Society</h3><p>Meets every Friday</p></div>
+            <button type="button" class="btn" data-toggle data-club data-on="Joined" data-off="Join" aria-pressed="false">Join</button>
+          </li>
+          <li class="item">
+            <span class="avatar a3" aria-hidden="true">📷</span>
+            <div class="item-body"><h3>Photography Circle</h3><p>Meets every Saturday</p></div>
+            <button type="button" class="btn" data-toggle data-club data-on="Joined" data-off="Join" aria-pressed="false">Join</button>
+          </li>
+        </ul>
+      </article>
+
+      <!-- 3. Announcements -->
+      <article id="announcements" class="card">
+        <header class="card-header">
+          <span class="card-icon" aria-hidden="true">📢</span>
+          <h2>Announcements</h2>
+          <label class="pin"><input type="checkbox"> Pin</label>
+        </header>
+        <ul class="item-list">
+          <li class="item">
+            <div class="item-body"><h3><span class="badge badge-urgent">Urgent</span> Exam fee deadline</h3><p>Pay before 10 December.</p></div>
+            <button type="button" class="btn" data-read>Mark read</button>
+          </li>
+          <li class="item">
+            <div class="item-body"><h3>Library hours extended</h3><p>Open until midnight during exams.</p></div>
+            <button type="button" class="btn" data-read>Mark read</button>
+          </li>
+          <li class="item">
+            <div class="item-body"><h3>Winter break schedule</h3><p>Classes resume in January.</p></div>
+            <button type="button" class="btn" data-read>Mark read</button>
+          </li>
+        </ul>
+      </article>
+
+      <!-- 4. Campus Services -->
+      <article id="services" class="card card-wide">
+        <header class="card-header">
+          <span class="card-icon" aria-hidden="true">🛠️</span>
+          <h2>Campus Services</h2>
+          <label class="pin"><input type="checkbox"> Pin</label>
+        </header>
+        <ul class="service-grid">
+          <li><button type="button" class="service" data-service="Library: open 8 AM to 12 midnight, Central Block." aria-pressed="false"><span aria-hidden="true">📚</span> Library</button></li>
+          <li><button type="button" class="service" data-service="Transport: shuttles leave the main gate every 20 minutes." aria-pressed="false"><span aria-hidden="true">🚌</span> Transport</button></li>
+          <li><button type="button" class="service" data-service="Health Centre: walk-ins 9 AM to 5 PM, near Hostel A." aria-pressed="false"><span aria-hidden="true">🩺</span> Health Centre</button></li>
+          <li><button type="button" class="service" data-service="IT Help Desk: Wi-Fi and portal support, Room 104." aria-pressed="false"><span aria-hidden="true">💻</span> IT Help Desk</button></li>
+        </ul>
+        <p class="service-info" id="service-info" aria-live="polite">Select a service to see details.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">© 2026 Greenfield University · Smart Campus Dashboard</div>
+  </footer>
+</body>
+</html>
